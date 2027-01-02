@@ -1,0 +1,1 @@
+import"./page.B0Ks2GOW.js";
